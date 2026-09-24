@@ -166,10 +166,10 @@ function projects() {
   const width = 1200;
   const winY = 30;
   const items = [
+    { name: 'jev-sentinel', stack: 'TypeSafe Jev · Laya · Python',  desc: 'sub-15ms context observability, deterministic decision gating, self-healing & self-improving' },
     { name: 'scrape-heal',  stack: 'TypeScript · Playwright · npm', desc: 'a scraper that repairs its own selectors when the site redesigns — verify-then-ship' },
     { name: 'CodeGuardian', stack: 'LangGraph · Claude · RAG',      desc: '8-agent code review — human review time −60%, coverage up to 87%' },
     { name: 'TurboForge',   stack: 'Temporal GANs · PyTorch',       desc: 'wind-farm digital twin — faults caught before downtime, 0.91 AUC' },
-    { name: 'GridIQ',       stack: 'XGBoost · SHAP · GeoPandas',    desc: 'flags renewable energy projects at capital-withdrawal risk' },
   ];
 
   const rows = [];

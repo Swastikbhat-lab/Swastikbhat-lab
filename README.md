@@ -18,11 +18,11 @@
 
 <div align="center">
 
-<img src="assets/projects-v1.svg" alt="What I've built — scrape-heal, CodeGuardian, TurboForge, GridIQ" width="100%">
+<img src="assets/projects-v1.svg" alt="What I've built — jev-sentinel, scrape-heal, CodeGuardian, TurboForge" width="100%">
 
 </div>
 
-**Repos** — [scrape-heal](https://github.com/Swastikbhat-lab/scrape-heal) · [CodeGuardian](https://github.com/Swastikbhat-lab/CodeGuardian) · [TurboForge](https://github.com/Swastikbhat-lab/TurboForge) · GridIQ
+**Repos** — [jev-sentinel](https://github.com/Swastikbhat-lab/jev-sentinel) · [scrape-heal](https://github.com/Swastikbhat-lab/scrape-heal) · [CodeGuardian](https://github.com/Swastikbhat-lab/CodeGuardian) · [TurboForge](https://github.com/Swastikbhat-lab/TurboForge)
 
 ## Open source
 
