@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  MS in Computer Science @ GWU &nbsp;·&nbsp; Arlington, VA &nbsp;·&nbsp; Open to applied AI/ML roles
+  MS in Computer Science @ GWU &nbsp;·&nbsp; Arlington, VA
 </p>
 
 <p align="center">
