@@ -5,7 +5,7 @@
 **AI/ML engineer** building agents that make decisions — and systems that survive contact with reality.
 
 [![email](assets/badge-email.svg)](mailto:s.bhat@gwu.edu)
-[![portfolio](assets/badge-portfolio.svg)](https://wise-white-iebpvfefdq.edgeone.app/)
+[![portfolio](assets/badge-portfolio.svg)](https://swastikbhat-lab.github.io/)
 [![github](assets/badge-github.svg)](https://github.com/Swastikbhat-lab)
 
 <img src="assets/achievements-v2.svg" alt="achievements — repos, degree, TruthfulQA, AUC, review time, license" width="100%">

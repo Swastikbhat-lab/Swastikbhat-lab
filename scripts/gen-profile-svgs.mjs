@@ -112,7 +112,7 @@ const footer = session({
   lines: [
     { t: 'cmd', s: '$ cat contact' },
     { t: 'out', s: 'email → s.bhat@gwu.edu' },
-    { t: 'out', s: 'site  → https://wise-white-iebpvfefdq.edgeone.app/' },
+    { t: 'out', s: 'site  → https://swastikbhat-lab.github.io/' },
     { t: 'out', s: 'motto → an output that changes a business decision beats a benchmark that impresses nobody' },
   ],
 });

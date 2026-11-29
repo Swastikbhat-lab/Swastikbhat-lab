@@ -11,7 +11,7 @@
 
   <text x="70" y="116" font-size="18" fill="#57606a">$ cat contact</text>
   <text x="70" y="146" font-size="18" fill="#1f2328">email → s.bhat@gwu.edu</text>
-  <text x="70" y="176" font-size="18" fill="#1f2328">site  → https://wise-white-iebpvfefdq.edgeone.app/</text>
+  <text x="70" y="176" font-size="18" fill="#1f2328">site  → https://swastikbhat-lab.github.io/</text>
   <text x="70" y="206" font-size="18" fill="#1f2328">motto → an output that changes a business decision beats a benchmark that impresses nobody</text>
 
   <rect x="70" y="230" width="10" height="20" fill="#1f2328">
