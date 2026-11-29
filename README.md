@@ -51,6 +51,10 @@ Merged **[benoitc/gunicorn#3685](https://github.com/benoitc/gunicorn/pull/3685)*
 
 ---
 
+> “If you want to win the lottery, you have to make the money to buy a ticket.”
+>
+> — Lou Bloom, *Nightcrawler*
+
 <p align="center">
   <sub>Arlington, VA · <a href="mailto:s.bhat@gwu.edu">s.bhat@gwu.edu</a> · <a href="https://swastikbhat-lab.github.io/">swastikbhat-lab.github.io</a></sub>
 </p>
