@@ -43,11 +43,15 @@ Merged **[benoitc/gunicorn#3685](https://github.com/benoitc/gunicorn/pull/3685)*
 
 ## Toolbox
 
-**Languages** — <img src="assets/badge-python.svg" alt="Python" height="28"> <img src="assets/badge-typescript.svg" alt="TypeScript" height="28"> <img src="assets/badge-java.svg" alt="Java" height="28"> <img src="assets/badge-cpp.svg" alt="C++" height="28">
+**𝕷𝖆𝖓𝖌𝖚𝖆𝖌𝖊𝖘** — 𝑷𝒚𝒕𝒉𝒐𝒏 · 𝑻𝒚𝒑𝒆𝑺𝒄𝒓𝒊𝒑𝒕 · 𝑱𝒂𝒗𝒂 · 𝑪++ · 𝑺𝑸𝑳
 
-**AI / ML** — <img src="assets/badge-pytorch.svg" alt="PyTorch" height="28"> <img src="assets/badge-scikit-learn.svg" alt="scikit-learn" height="28"> <img src="assets/badge-tensorflow.svg" alt="TensorFlow" height="28"> <img src="assets/badge-numpy.svg" alt="NumPy" height="28"> <img src="assets/badge-pandas.svg" alt="Pandas" height="28">
+**𝕬𝕴 / 𝕸𝕷** — 𝑷𝒚𝑻𝒐𝒓𝒄𝒉 · 𝑻𝒓𝒂𝒏𝒔𝒇𝒐𝒓𝒎𝒆𝒓𝒔 · 𝑮𝑵𝑵𝒔 · 𝑮𝑨𝑵𝒔 · 𝑿𝑮𝑩𝒐𝒐𝒔𝒕 · 𝒔𝒄𝒊𝒌𝒊𝒕-𝒍𝒆𝒂𝒓𝒏 · 𝑴𝑵𝑬-𝑷𝒚𝒕𝒉𝒐𝒏 · 𝑺𝒊𝒈𝒏𝒂𝒍 𝑷𝒓𝒐𝒄𝒆𝒔𝒔𝒊𝒏𝒈
 
-**Agents & data** — <img src="assets/badge-langgraph.svg" alt="LangGraph" height="28"> <img src="assets/badge-postgresql.svg" alt="PostgreSQL" height="28"> <img src="assets/badge-mysql.svg" alt="MySQL" height="28"> <img src="assets/badge-mlflow.svg" alt="MLflow" height="28">
+**𝕬𝖌𝖊𝖓𝖙𝖘 & 𝕯𝖆𝖙𝖆** — 𝑳𝒂𝒏𝒈𝑮𝒓𝒂𝒑𝒉 · 𝑴𝒖𝒍𝒕𝒊-𝑨𝒈𝒆𝒏𝒕 𝑺𝒚𝒔𝒕𝒆𝒎𝒔 · 𝑹𝑨𝑮 · 𝑬𝒎𝒃𝒆𝒅𝒅𝒊𝒏𝒈𝒔 · 𝑴𝒐𝒅𝒆𝒍 𝑬𝒗𝒂𝒍𝒖𝒂𝒕𝒊𝒐𝒏 · 𝑷𝒂𝒏𝒅𝒂𝒔 · 𝑵𝒖𝒎𝑷𝒚
+
+**𝕭𝖆𝖈𝖐𝖊𝖓𝖉 & 𝕮𝖑𝖔𝖚𝖉** — 𝑭𝒂𝒔𝒕𝑨𝑷𝑰 · 𝑭𝒍𝒂𝒔𝒌 · 𝑺𝒑𝒓𝒊𝒏𝒈 𝑩𝒐𝒐𝒕 · 𝑵𝒐𝒅𝒆.𝒋𝒔 · 𝑮𝒓𝒂𝒑𝒉𝑸𝑳 · 𝑹𝑬𝑺𝑻 · 𝒈𝑹𝑷𝑪 · 𝑫𝒐𝒄𝒌𝒆𝒓 · 𝑲𝒖𝒃𝒆𝒓𝒏𝒆𝒕𝒆𝒔 · 𝑨𝑾𝑺 (𝑺𝟑, 𝑳𝒂𝒎𝒃𝒅𝒂, 𝑫𝒚𝒏𝒂𝒎𝒐𝑫𝑩) · 𝑷𝒐𝒔𝒕𝒈𝒓𝒆𝑺𝑸𝑳 · 𝑴𝒚𝑺𝑸𝑳 · 𝑺𝒕𝒓𝒊𝒑𝒆
+
+**𝕯𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗 𝕿𝖔𝖔𝖑𝖘** — 𝑮𝒊𝒕 · 𝑮𝒊𝒕𝑯𝒖𝒃 𝑨𝒄𝒕𝒊𝒐𝒏𝒔 · 𝒑𝒚𝒕𝒆𝒔𝒕 · 𝑳𝒊𝒏𝒖𝒙 · 𝑺𝒆𝒏𝒕𝒓𝒚 · 𝑳𝒂𝒏𝒈𝒇𝒖𝒔𝒆 · 𝑴𝒂𝒕𝒑𝒍𝒐𝒕𝒍𝒊𝒃
 
 ---
 
