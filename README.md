@@ -1,57 +1,58 @@
-<div align="center">
+<h1 align="center">Swastik Bhat</h1>
 
-<img src="assets/header-v6.svg" alt="Swastik Bhat — AI/ML engineer" width="100%">
+<p align="center">
+  <strong>AI/ML engineer</strong> building agents that make decisions — and systems that survive contact with reality.
+</p>
 
-**AI/ML engineer** building agents that make decisions — and systems that survive contact with reality.
+<p align="center">
+  MS in Computer Science @ GWU &nbsp;·&nbsp; Arlington, VA &nbsp;·&nbsp; Open to applied AI/ML roles
+</p>
 
-[![email](assets/badge-email.svg)](mailto:s.bhat@gwu.edu)
-[![portfolio](assets/badge-portfolio.svg)](https://swastikbhat-lab.github.io/)
-[![github](assets/badge-github.svg)](https://github.com/Swastikbhat-lab)
+<p align="center">
+  <a href="mailto:s.bhat@gwu.edu"><img src="assets/badge-email.svg" alt="Email" height="36"></a>
+  <a href="https://swastikbhat-lab.github.io/"><img src="assets/badge-portfolio.svg" alt="Portfolio" height="36"></a>
+  <a href="https://github.com/Swastikbhat-lab"><img src="assets/badge-github.svg" alt="GitHub" height="36"></a>
+</p>
 
-<img src="assets/achievements-v2.svg" alt="achievements — repos, degree, TruthfulQA, AUC, review time, license" width="100%">
+I build **verification-first AI systems**: the model can propose, but the checks decide. That thread runs through my work on multi-agent code review, self-healing scrapers, and code-repair loops that only keep a patch after re-running the tests.
 
-</div>
+## Currently
 
----
+- Building agent systems where every claim is backed by a test, a check, or the live page.
+- Learning how to scale multi-agent systems past the prototype, plus the RL fundamentals underneath them.
+- Open to applied AI/ML roles where the output changes a business decision.
 
-## What I've built
+## Selected work
 
-<div align="center">
+| Project | What it does | Stack |
+|---|---|---|
+| **[kintsugi](https://github.com/Swastikbhat-lab/kintsugi)** | Self-healing repair loop for codebases; every fix is proven by re-running the checks before it ships. | TypeScript · Python |
+| **[scrape-heal](https://github.com/Swastikbhat-lab/scrape-heal)** | Detects broken scraper selectors after a site redesign and repairs them only after verifying the fix on the live page. | TypeScript · Playwright |
+| **[CodeGuardian](https://github.com/Swastikbhat-lab/CodeGuardian)** | 8-agent code review that finds bugs, generates tests, and proposes fixes with full Langfuse observability. | LangGraph · Claude · RAG |
+| **[TurboForge](https://github.com/Swastikbhat-lab/TurboForge)** | Generative digital twin for wind farms; predicts turbine failures before downtime. | PyTorch · Temporal GANs |
 
-<img src="assets/projects-v1.svg" alt="What I've built — jev-sentinel, scrape-heal, CodeGuardian, TurboForge" width="100%">
+## Selected results
 
-</div>
-
-**Repos** — [jev-sentinel](https://github.com/Swastikbhat-lab/jev-sentinel) · [scrape-heal](https://github.com/Swastikbhat-lab/scrape-heal) · [CodeGuardian](https://github.com/Swastikbhat-lab/CodeGuardian) · [TurboForge](https://github.com/Swastikbhat-lab/TurboForge)
+- **TruthfulQA ≥ GPT-4** — no fine-tuning, no labels; an unsupervised label-elicitation algorithm from a 2025 paper.
+- **Review time −60%** — CodeGuardian's 8-agent review also raised coverage to 87%.
+- **0.91 AUC** — TurboForge catches wind-farm faults before downtime.
 
 ## Open source
 
-<div align="center">
+Merged **[benoitc/gunicorn#3685](https://github.com/benoitc/gunicorn/pull/3685)** — reject chunked request bodies missing the final CRLF (RFC 9112 §7.1.2), closing a request-smuggling gap. Ships in gunicorn 26.1.0.
 
-<img src="assets/opensource-v1.svg" alt="Open source — merged PR into gunicorn, shipping in 26.1.0" width="100%">
+## Toolbox
 
-</div>
+**Languages** — <img src="assets/badge-python.svg" alt="Python" height="28"> <img src="assets/badge-typescript.svg" alt="TypeScript" height="28"> <img src="assets/badge-java.svg" alt="Java" height="28"> <img src="assets/badge-cpp.svg" alt="C++" height="28">
 
-## Tech stack
+**AI / ML** — <img src="assets/badge-pytorch.svg" alt="PyTorch" height="28"> <img src="assets/badge-scikit-learn.svg" alt="scikit-learn" height="28"> <img src="assets/badge-tensorflow.svg" alt="TensorFlow" height="28"> <img src="assets/badge-numpy.svg" alt="NumPy" height="28"> <img src="assets/badge-pandas.svg" alt="Pandas" height="28">
 
-**Languages** — ![Python](assets/badge-python.svg) ![Java](assets/badge-java.svg) ![TypeScript](assets/badge-typescript.svg) ![C++](assets/badge-cpp.svg)
-
-**AI / ML** — ![PyTorch](assets/badge-pytorch.svg) ![scikit-learn](assets/badge-scikit-learn.svg) ![TensorFlow](assets/badge-tensorflow.svg) ![NumPy](assets/badge-numpy.svg) ![Pandas](assets/badge-pandas.svg) ![Plotly](assets/badge-plotly.svg) ![SciPy](assets/badge-scipy.svg)
-
-**Agents & Data** — ![LangGraph](assets/badge-langgraph.svg) ![PostgreSQL](assets/badge-postgresql.svg) ![MySQL](assets/badge-mysql.svg) ![mlflow](assets/badge-mlflow.svg)
-
-## GitHub stats
-
-<div align="center">
-
-<img src="assets/stats-v3.svg" alt="GitHub stats — 7 years on GitHub, 13 repos, 61 commits this year, Python-led stack" width="100%">
-
-</div>
+**Agents & data** — <img src="assets/badge-langgraph.svg" alt="LangGraph" height="28"> <img src="assets/badge-postgresql.svg" alt="PostgreSQL" height="28"> <img src="assets/badge-mysql.svg" alt="MySQL" height="28"> <img src="assets/badge-mlflow.svg" alt="MLflow" height="28">
 
 ---
 
-<div align="center">
+> An output that changes a business decision beats a benchmark that impresses nobody.
 
-<img src="assets/footer-v3.svg" alt="contact — email, site, motto" width="100%">
-
-</div>
+<p align="center">
+  <sub>Arlington, VA · <a href="mailto:s.bhat@gwu.edu">s.bhat@gwu.edu</a> · <a href="https://swastikbhat-lab.github.io/">swastikbhat-lab.github.io</a></sub>
+</p>
