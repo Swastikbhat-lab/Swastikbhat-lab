@@ -51,8 +51,6 @@ Merged **[benoitc/gunicorn#3685](https://github.com/benoitc/gunicorn/pull/3685)*
 
 ---
 
-> An output that changes a business decision beats a benchmark that impresses nobody.
-
 <p align="center">
   <sub>Arlington, VA · <a href="mailto:s.bhat@gwu.edu">s.bhat@gwu.edu</a> · <a href="https://swastikbhat-lab.github.io/">swastikbhat-lab.github.io</a></sub>
 </p>
